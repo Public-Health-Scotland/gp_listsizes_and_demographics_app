@@ -1,0 +1,384 @@
+/* CSS styles used in the shiny app */
+  :root{
+    --white: #ffffff;
+      --black: #000000;
+      --phs-purple: #3F3685;
+      --phs-blue: #0078D4;
+      --phs-green: #83BB26;
+      --phs-graphite: #948DA3;
+      --phs-magenta: #9B4393;
+      --phs-teal-30: #BCD9DA;
+      --phs-teal-50: #8FBFC2;
+      --phs-teal-80: #4B999D;
+      --phs-purple-80: #655E9D;
+      --phs-purple-30: #C5C3DA;
+      --phs-magenta-30: #E1C7DF;
+      --phs-liberty-10: #F0EFF3;
+      --light-grey: #ddd;
+  }
+
+/* Setting header colour */
+  h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6 {
+    color: var(--phs-purple);
+  }
+/* Body styles */
+  body {
+    font-family: Arial;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--black);
+    background-color: var(--white);
+  }
+
+
+/* Style sidebars/well panels */
+.well {
+  background-color:#ffffff; 
+  border: 0 solid #336699;
+  padding: 5px; 
+  box-shadow: none; 
+  
+}
+/* Navigation bar following PHS colour scheme */
+  .navbar-default {color: var(--white); background-color: var(--phs-purple); }
+.navbar-default .navbar-brand, .navbar-default:hover .navbar-brand:hover, .navbar-brand {color: var(--phs-purple); background-color: var(--white)}
+.navbar-default .navbar-nav > li > a {color: var(--white);}
+.navbar-default .navbar-nav > .active > a, .navbar-default .navbar-nav > .active > a:focus, .navbar-default .navbar-nav > .active > a:hover {
+  color: var(--white);
+  background-color: var(--phs-purple-80);
+}
+.navbar-default .navbar-nav > li > a:hover, .navbar-default .navbar-nav > li > a:focus {
+  color: var(--white);     background-color: var(--phs-purple-80);}
+
+/* Style hyperlinks */
+/*External links */
+.externallink{color: var(--phs-purple); font-weight: bold;} 
+
+.externallink:hover {text-decoration: underline; color: var(--phs-purple-30); font-weight: bold;}
+
+/* Border tables - th, td puts within the table as well 
+  .border-table{border:1px solid var(--phs-purple);}
+th, td {
+  border: 1px solid var(--phs-purple-30);
+  padding-right: 1px;
+}
+.container-fluid {
+  padding-right: 15px;
+  padding-left: 20px;
+  margin-right: 15px;
+  margin-left: 15px;
+}
+*/
+
+/* Button styles */
+  .btn {
+    background-color: var(--phs-magenta-30);
+    color: black; background-image:none;
+    border: 2px solid var(--phs-purple);
+    border-radius: 10px;
+  }
+.btn:hover{background-color:#9F9BC2; border: 2px solid var(--phs-purple-30);
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 8px 20px 0 rgba(0,0,0,0.19);
+}
+.btn:focus{background-color:#9F9BC2; border: 2px solid var(--phs-purple-30);
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 8px 20px 0 rgba(0,0,0,0.19);}
+.btn:active{background-color:#9F9BC2; border: 2px solid var(--phs-purple-30);
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 8px 20px 0 rgba(0,0,0,0.19);}
+.btn:checked{background-color:#9F9BC2; border: 2px solid var(--phs-purple-30);
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 8px 20px 0 rgba(0,0,0,0.19);}
+
+/* Title of selectize input boxes*/
+  label {
+    display: inline-block;
+    max-width: 100%;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: var(--phs-purple);
+  }
+/* Links   ---  */
+  a {
+    color: var(--phs-purple);
+  }
+
+/* Dropdown menu */
+  .dropdown-menu>.active>a, .dropdown-menu>.active>a:focus, .dropdown-menu>.active>a:hover {
+    color: var(--white);
+    text-decoration: none;
+    background-color: var(--phs-teal-50);
+    outline: 0;
+  }
+
+
+
+/* Data table page selectors */
+
+  .pagination > li > a
+{
+  background-color: var(--phs-liberty-10);
+  color: var(--phs-purple);
+  transition: background-color .3s;
+}
+
+.pagination > li > a:focus,
+.pagination > li > a:hover,
+.pagination > li > span:focus,
+.pagination > li > span:hover
+{
+  color:var(--phs-purple);
+  background-color: var(--phs-teal-50);
+  border-color: var(--phs-teal-80);
+  border-radius: 5px;
+}
+
+.pagination > .active > a
+{
+  color: var(--phs-purple);
+  background-color: var(--phs-teal-50) !Important;
+  border: solid 1px var(--phs-teal-50) !Important;
+}
+
+.pagination > .active > a:hover
+{
+  background-color: var(--phs-teal-50) !Important;
+  border: solid 1px var(--phs-teal-50);
+}
+
+/* data table */
+
+  .table > .tbody > tr.active th,
+.table > .tbody > tr.active td{
+  background-color: var(--phs-purple);
+  color: var(--white);
+}
+
+
+/* INFO BOXES */
+
+/* remove default info box icon*/
+
+.far.fa-chart-bar{
+  display: none;
+}
+
+.data_boxes_rp .info-box{
+  
+  height: 200px;
+  background: #F0EFF3;
+}
+
+.data_boxes_simd .info-box{
+  
+  background: #F0EFF3;
+}
+
+/* Change the DOWNLOAD DATA buttons   - must go above the radio button styling otherwise it is overridden */
+.btn:not(.dropdown-toggle):not(.btn-primary):not(.bs-select-all):not(.bs-deselect-all) {
+  margin: 5px;
+  font-weight: bold;
+  background-color: var(--phs-magenta-30);
+  color: var(--phs-magenta-liberty);
+  border-color: var(--phs-magenta-30);
+  
+}
+
+
+/* FILTERS */
+
+
+
+
+/* this adds light purple background behind the title of the data type selectors */
+/*.form-group.active {
+  margin-bottom: 5px;
+  background-color: #ECEBF3;
+  border-radius: 10px;
+} 
+
+
+/* this adds a light purple shading to behind the drop-down boxes to make them standout */
+ .shiny-input-container:not(.shiny-input-container-inline):not(.shiny-input-radiogroup){
+    width: auto;
+    background-color: #ECEBF3;
+    padding:5px 5px 0 5px ;
+    border-radius: 10px;
+  } 
+
+/* SIDE BAR SELECTORS */
+
+/* Changes the background colours of the buttons to match PHS colours, and adds rounded corners */
+.btn-primary {
+  color: #3F3685;
+  font-weight: bold;
+  background-color: #ECEBF3;
+  border-color: #ffffff;
+  border-radius: 10px;
+  padding: 5px;
+  
+}
+
+
+/* This changes the colour of the button when you hover over it */
+.btn-primary:hover {
+  color: #ffffff;
+  font-weight: bold;
+  background-color: #433684;
+  border-color: #ffffff;
+  
+} 
+
+
+/* This defines the colour of the active (clicked) button */
+.btn-primary.active:focus, .btn-primary.active:hover {
+color: #ffffff;
+  background-color: #3F3685;
+  border-color: #ffffff;
+  
+} 
+
+/* This defines the colour of the button that is selected when you first go to the tab */
+.btn-primary.active, .btn-primary:active, .open>.dropdown-toggle.btn-primary {
+  color: #ffffff;
+  font-weight: bold;
+  background-color: #3F3685;
+  border-color: #ffffff;
+  
+} 
+
+/* This defines the colour of the button in the instant it is clicked  */
+.btn-primary:hover:focus:active {
+  color: #ffffff;
+  font-weight: bold;
+  background-color: #3F3685;
+  border-color: #ffffff;
+  
+} 
+
+/* Info box 
+
+.info-box {
+    background-color: #ECEBF3 !Important;
+} */
+
+/* FONT COLOURS AND CHART FORMATS */
+
+/* Change font colour of all headers to PHS dark purple */
+h2, h3, h4 {
+  color: #3F3685;
+  font-weight: bold;
+  
+}
+
+/* Remove the traces from the plot slider */
+.rangeslider-rangeplot, .overplot .rangeslider-bg {
+  display:none;
+  
+}
+/* Landing page: Additional links ------------------*/ 
+/* Footer container for bottom of homepage*/ 
+.phs-purple-container{
+  background-color:#3f3685; /* Make PHS purple to match PHS website footer*/
+  
+}
+
+/* Displays links in footer from top to bottom  */   
+.links-item{
+  display:flex;
+  margin:10px;
+  flex-direction:column;
+  flex:1;
+
+}
+
+.links-item > h3{
+  color:var(--phs-purple-30); /*- #d2cfeb; Changes links headers color to light purple -- */
+}
+
+/* Styling bottom section of footer (i.e. links to stay in contact, newsletter sign up etc.*/
+.bottom-links {
+  display:flex;
+  flex-direction:row;
+  column-gap:20px;
+  padding:15px;
+} 
+
+/* Add left border to groups of links on smaller screens to make easier to read */ 
+@media (max-width: 800px) {
+  .links-item > a {
+   border-left-style:solid;
+   padding-left:10px;
+  }
+}
+.links-item > a{
+  color:#d2cfeb;
+  font-size:16px;
+}
+
+.bottom-links > a{
+  color: #d2cfeb;
+  font-size:16px;
+}
+
+
+ /* responsive layout for items placed in container - for larger screens*/
+.container-inner-contents{
+  display: flex;
+  flex-direction: row;
+  padding-left:10px;
+  padding-right:10px;
+}  
+
+ /* responsive layout for items placed in container - for for smaller screens*/
+@media (max-width: 800px) {
+.container-inner-contents {
+    flex-direction: column;
+}
+}
+
+.dropdown-submenu {
+  position: relative;
+}
+
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  -webkit-border-radius: 0 6px 6px 6px;
+  -moz-border-radius: 0 6px 6px;
+  border-radius: 0 6px 6px 6px;
+}
+
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #ccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+
+.dropdown-submenu:hover>a:after {
+  border-left-color: #fff;
+}
+
+.dropdown-submenu.pull-left {
+  float: none;
+}
+
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  -webkit-border-radius: 6px 0 6px 6px;
+  -moz-border-radius: 6px 0 6px 6px;
+  border-radius: 6px 0 6px 6px;
+}t: .1rem;
+}
